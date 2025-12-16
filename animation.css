@@ -1,0 +1,25 @@
+.card-icon {
+  margin: 0 0.5rem;
+  animation:zoomIn;
+  animation-duration: 2s;
+}
+.timeline-item {
+  margin: 0 0.5rem;
+  animation:lightSpeedInRight;
+  animation-duration: 2s;
+}
+.hero-title {
+  margin: 0 0.5rem;
+  animation:flip;
+  animation-duration: 2s;
+}
+.section-title {
+  margin: 0 0.5rem;
+  animation:backInDown;
+  animation-duration: 2s;
+}
+.section-title2 {
+  margin: 0 0.5rem;
+  animation:rotateIn;
+  animation-duration: 2s;
+}
